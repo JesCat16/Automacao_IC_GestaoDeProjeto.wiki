@@ -16,3 +16,4 @@ Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que 
 
 ## Páginas da Wiki
 1. [Canvas do Projeto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Canva)
+2. [Backlog de Produto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Backlog-de-Produto)
