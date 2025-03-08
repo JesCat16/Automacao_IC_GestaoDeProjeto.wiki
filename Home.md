@@ -7,4 +7,10 @@
 * **Dev**: Jéssica Martins Jesus
 
 ## Sobre o Projeto
+Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que torne o sistema de cadastro de Iniciações Cientificas mais fácil e rápido.<br>Para isso criaremos um sistema de busca de professor, este poderá buscar professores através de temas usando o Currículo Lattes como base.
 
+***
+
+
+## Páginas da Wiki
+1. [Canvas do Projeto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Canva)
