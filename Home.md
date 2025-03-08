@@ -1,13 +1,15 @@
 # Bem vindo a wiki do projeto Automação IC!
 
+## Sobre o Projeto
+Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que torne o sistema de cadastro de Iniciações Cientificas mais fácil e rápido.<br>Para isso criaremos um sistema de busca de professor, este poderá buscar professores através de temas usando o Currículo Lattes como base.
+
+***
+
 ## Equipe:
 * **PO/GP**: Ana Carolina Cogo Nami
 * **Dev/SM**: Enzo Lima Cassin
 * **Dev**: Bruno Andwele Alves Antunes
 * **Dev**: Jéssica Martins Jesus
-
-## Sobre o Projeto
-Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que torne o sistema de cadastro de Iniciações Cientificas mais fácil e rápido.<br>Para isso criaremos um sistema de busca de professor, este poderá buscar professores através de temas usando o Currículo Lattes como base.
 
 ***
 
