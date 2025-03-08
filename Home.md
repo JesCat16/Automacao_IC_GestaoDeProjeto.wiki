@@ -9,7 +9,7 @@ Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que 
 * **PO/GP**: Ana Carolina Cogo Nami
 * **Dev/SM**: Enzo Lima Cassin
 * **Dev**: Bruno Andwele Alves Antunes
-* **Dev**: Jéssica Martins Jesus
+* **Dev**: Jéssica Martins de Jesus
 
 ***
 
