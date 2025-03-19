@@ -22,16 +22,18 @@
 </tr>
 <tr>
     <td>Pós-Condição</td>
-    <td>Saberá se poderá fazer a iniciação</td>
+    <td>Saberá se poderá fazer a IC</td>
 </tr>
 <tr>
     <td>Fluxo Principal</td>
     <td>
         1. O professor seleciona a opção de submeter IC<br>
-        2. O sistema mostra formulário de preenchimento requerindo informações da IC e dos alunos que irão desenvolve-la<br>
+        2. O sistema mostra formulário de preenchimento requerindo informações da IC e
+ dos alunos que irão desenvolve-la<br>
         3. O professor preencher o formulário e o envia para o sistema clicando em enviar<br>
         4. O sistema irá analisar se os alunos estão aptos para desenvolver a IC<br>
         5. O sistema submete a IC em definitivo
+        6. O sistema informa o professor que a IC foi aprovada para desenvolvimento<br>
     </td>
 </tr>
 <tr>
@@ -55,3 +57,110 @@
     </td>
 </tr>
 </table>
+
+
+***
+
+# UC-03 Visualizar status das ICs
+<table border="1">
+<tr>
+    <td><b>Caso de Uso</b></td>
+    <td><b>Descrição</b></td>
+</tr>
+<tr>
+    <td>Identificador</td>
+    <td>UC-03 Visualizar status das ICs</td>
+</tr>
+<tr>
+    <td>Função</td>
+    <td>Visualizar quais são os status de todas as ICs</td>
+</tr>
+<tr>
+    <td>Atores</td>
+    <td>Coordenador de Iniciação Científica ou Secretaria</td>
+</tr>
+<tr>
+    <td>Pré-Condição</td>
+    <td>Atores precisam estar logados no sistema e deve existir pelo menos uma IC ativa</td>
+</tr>
+<tr>
+    <td>Pós-Condição</td>
+    <td>Atores saberão qual status de cada uma das ICs</td>
+</tr>
+<tr>
+    <td>Fluxo Principal</td>
+    <td>
+        1. O Coordenador acessa portal<br>
+        2. O sistema mostra os professores mais compatíveis com o tema da IC<br>
+        3. O professor irá escolher uma das opções de professores para revisar a IC<br>
+        4. O sistema irá enviar a proposta para o proposta para professor<br>
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo</td>
+    <td>
+       Não há fluxo alternativo.
+    </td>
+</tr>
+<tr>
+    <td>Fluxo de Exceção</td>
+    <td>
+        Não há fluxo de exceção.
+    </td>
+</tr>
+</table>
+
+
+***
+
+# UC-02 Selecionar professor revisor
+<table border="1">
+<tr>
+    <td><b>Caso de Uso</b></td>
+    <td><b>Descrição</b></td>
+</tr>
+<tr>
+    <td>Identificador</td>
+    <td>UC_02 Selecionar professor revisor</td>
+</tr>
+<tr>
+    <td>Função</td>
+    <td>Selecionar professor para revisar submissão de iniciação e os seus relatórios após sistema apontar professores mais compatíveis com tema da IC</td>
+</tr>
+<tr>
+    <td>Atores</td>
+    <td>Coordenador de Iniciação Científica</td>
+</tr>
+<tr>
+    <td>Pré-Condição</td>
+    <td>Coordenador precisa estar logado no sistema e deve existir pelo menos uma IC sem professor revisor</td>
+</tr>
+<tr>
+    <td>Pós-Condição</td>
+    <td>Professor escolhido receberá proposta de revisão</td>
+</tr>
+<tr>
+    <td>Fluxo Principal</td>
+    <td>
+        1. O Coordenador acessa proposta de IC<br>
+        2. O sistema mostra os professores mais compatíveis com o tema da IC<br>
+        3. O professor irá escolher uma das opções de professores para revisar a IC<br>
+        4. O sistema irá enviar a proposta para o proposta para professor<br>
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo</td>
+    <td>
+       Não há fluxo alternativo.
+    </td>
+</tr>
+<tr>
+    <td>Fluxo de Exceção</td>
+    <td>
+        Não há fluxo de exceção.
+    </td>
+</tr>
+</table>
+
+
+***
