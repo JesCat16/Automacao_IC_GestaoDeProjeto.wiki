@@ -9,5 +9,10 @@
 ## TO BE
 ![ToBe](https://github.com/user-attachments/assets/abdf911e-4a4c-4bc0-9d82-1fba024fa0e7)
 
+### Cadastrar IC
+![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/ToBeSubmeterIC.drawio.png)
 ![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/ToBe.drawio.svg)
+
+### Buscar Corretor
+![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/BuscarProfessor.drawio.png)
 ![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/BuscarProfessor.drawio.svg)
