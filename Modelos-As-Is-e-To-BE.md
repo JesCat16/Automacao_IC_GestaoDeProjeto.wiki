@@ -16,3 +16,6 @@
 ### Buscar Corretor
 <!-- ![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/BuscarProfessor.drawio.png) -->
  ![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/BuscarProfessor.drawio.svg) 
+
+### Visualizar Status
+![](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/blob/main/ToBeStatus.drawio.svg)
