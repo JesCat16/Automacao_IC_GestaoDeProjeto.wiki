@@ -29,14 +29,16 @@ UC | UC-04 Selecionar professor | Justificativa
 Tipo de interação | 5 | Uso de Interface Gráfica, se comunicar via rede com API do banco de dados, se comunicar via rede com API do Lattes
 Regras de negócio | 2 | Contém: Estar logado e ter IC cadastrada sem professor revisor
 Entidades | 2 | Professor e IC
-Tipo de manipulação | 3 | Atualiza a variável de professor corretor
+Tipo de manipulação | 3 | Atualiza a variável de professor corretor no protocolo da IC
+Total | 12
 
 UC | UC-05 Enviar resposta sobre proposta de correção | Justificativa
 -- | -- | --
-Tipo de interação | 3 | Interface gráfica
-Regras de negócio | 2 | Contém: Estar logado e ter IC cadastrada sem professor revisor
-Entidades | 1 | Coordenador
-Tipo de manipulação | 3 | Atualiza a variável de professor corretor
+Tipo de interação | 3 | Uso de Interface Gráfica, se comunicar via rede com API do banco de dados
+Regras de negócio | 2 | Contém 2 regras: Estar logado e professor precisa ter sido escolhido pelo coordenador
+Entidades | 2 | Professor e IC
+Tipo de manipulação | 3 |  Atualiza a variável de professor corretor no protocolo da IC
+Total | 10
 
 # Estimativa baseada em PUC
 
