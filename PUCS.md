@@ -15,6 +15,13 @@ Entidades | 1 | Coordenador
 Tipo de manipulação | 3 | Atualiza a variável de professor corretor
 
 
+UC | UC-03 | Justificativa
+-- | -- | --
+Tipo de interação | 3 | Uso de Interface Gráfica
+Regras de negócio | 2 | Contém regras: Estar logado no sistema e existir pelo menos uma IC ativa
+Entidades | 2 | Coordenador e Secretaria
+Tipo de manipulação | 1 | Leitura de dados
+
 
 # Estimativa baseada em PUC
 
