@@ -32,6 +32,7 @@ Tipo de manipulação | 3 | Atualiza a variável de professor corretor
 
 Caso de Uso | Tipo de Interção | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+UC-01 | 3 | 1 | 1 | 1 | 6 | 1 | 6 | 18 | 3
 UC-02 | 3 | 1 | 1 | 2 | 7 | 1 | 7 | 18 | 3,5
 UC-03 | 3 | 2 | 2 | 1|8|1|8|18|4
 UC-04 | 3 | 2 | 1 | 3 | 9 | 1 | 9 | 18 | 4,5
