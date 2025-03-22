@@ -10,7 +10,7 @@ Tipo de manipulação | 1 | Leitura do Status do aluno
 UC | UC-02 | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Uso com interação com interface gráfica
-Regras de negócio | 1 | Contém uma regra: estar logado no sistema
+Regras de negócio | 2 | Contém uma regra: estar logado no sistema e ter um aluno apto
 Entidades | 1 | Professor
 Tipo de manipulação | 2 | Criação de cadastro da IC
 
@@ -33,7 +33,7 @@ Tipo de manipulação | 3 | Atualiza a variável de professor corretor
 Caso de Uso | Tipo de Interção | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 UC-01 | 3 | 1 | 1 | 1 | 6 | 1 | 6 | 18 | 3
-UC-02 | 3 | 1 | 1 | 2 | 7 | 1 | 7 | 18 | 3,5
+UC-02 | 3 | 2 | 1 | 2 | 8 | 1 | 8 | 18 | 4
 UC-03 | 3 | 2 | 2 | 1|8|1|8|18|4
 UC-04 | 3 | 2 | 1 | 3 | 9 | 1 | 9 | 18 | 4,5
 
