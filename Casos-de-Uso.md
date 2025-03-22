@@ -1,6 +1,6 @@
 <img width="674" alt="image" src="https://github.com/user-attachments/assets/0c51541f-7247-4855-88be-43cee6610d9e" />
 
-# UC-01 Submeter Aluno
+# UC-01 Verificar Aluno
 <table border="1">
 <tr>
     <td><b>Caso de Uso</b></td>
@@ -8,11 +8,11 @@
 </tr>
 <tr>
     <td>Identificador</td>
-    <td>UC_01 Submeter IC</td>
+    <td>UC_01 Verificar Aluno</td>
 </tr>
 <tr>
     <td>Função</td>
-    <td>Submeter alunos para realizarem uma IC</td>
+    <td>Verificar alunos para realizarem uma IC</td>
 </tr>
 <tr>
     <td>Atores</td>
@@ -82,7 +82,7 @@
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>Estar logado no sistema e ter submetido alunos aptos para IC</td>
+    <td>Estar logado no sistema e ter verificado alunos aptos para IC</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
@@ -94,7 +94,7 @@
         1. O professor seleciona a opção de submeter IC<br>
         2. O sistema mostra formulário de preenchimento requerendo informações da IC<br>
         3. O professor preencher o formulário e o envia para o sistema clicando em enviar<br>
-        4. O sistema gera o protocolo da IC<br>
+        4. O sistema gera o protocolo da IC com os dados inseridos pelo professor e alunos verificados anteriormente<br>
         5. O sistema informa o professor que a IC foi aprovada para desenvolvimento e envia o protocolo para a secretaria<br>
     </td>
 </tr>
