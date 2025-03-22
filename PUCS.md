@@ -1,4 +1,12 @@
 # Pontos de UC
+
+UC | UC-01 | Justificativa
+-- | -- | --
+Tipo de interação | 3 | Uso de Interface Gráfica
+Regras de negócio | 1 | Contém: Estar logado
+Entidades | 1 | Professor
+Tipo de manipulação | 1 | Leitura do Status do aluno
+
 UC | UC-02 | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Uso com interação com interface gráfica
