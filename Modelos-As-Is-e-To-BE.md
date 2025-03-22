@@ -1,10 +1,12 @@
 ## AS IS
 
+### Cadastrar IC
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/b8e60852-a239-40f1-843e-5002abb3df3b" />
 
+### Buscar Corretor
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/de7204e0-75fa-40df-97ba-812cd478a9d7" />
 
-<img width="834" alt="image" src="https://github.com/user-attachments/assets/91864efa-cf99-44de-98eb-66ebc0eafe99" />
+### Visualizar Status
 
 ## TO BE
 <!-- ![ToBe](https://github.com/user-attachments/assets/abdf911e-4a4c-4bc0-9d82-1fba024fa0e7) -->
