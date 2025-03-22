@@ -25,3 +25,6 @@ UC-02 | 3 | 2 | 1 | 3 | 9 | 1 | 9 | 18 | 4,5
 
 
 # Calculos de esforço, prazos e custos
+PUC =  20h/puc
+Jornada =  8 horas.dia
+Valor hora = R$ 70,00 
