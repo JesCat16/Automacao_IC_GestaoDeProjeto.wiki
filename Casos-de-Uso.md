@@ -82,7 +82,7 @@
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>Ter submetido alunos aptos para IC</td>
+    <td>Estar logado no sistema e ter submetido alunos aptos para IC</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
