@@ -1,27 +1,34 @@
 # Pontos de UC
 
-UC | UC-01 | Justificativa
+UC | UC-01 Submeter Aluno | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Uso de Interface Gráfica
 Regras de negócio | 1 | Contém: Estar logado
 Entidades | 1 | Professor
 Tipo de manipulação | 1 | Leitura do Status do aluno
 
-UC | UC-02 | Justificativa
+UC | UC-02 Submeter IC | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Uso com interação com interface gráfica
 Regras de negócio | 2 | Contém uma regra: estar logado no sistema e ter um aluno apto
 Entidades | 1 | Professor
 Tipo de manipulação | 2 | Criação de cadastro da IC
 
-UC | UC-03 | Justificativa
+UC | UC-03 Visualizar status das ICs | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Uso de Interface Gráfica
 Regras de negócio | 2 | Contém regras: Estar logado no sistema e existir pelo menos uma IC ativa
 Entidades | 2 | Coordenador e Secretaria
 Tipo de manipulação | 1 | Leitura de dados
 
-UC | UC-04 | Justificativa
+UC | UC-04 Selecionar professor | Justificativa
+-- | -- | --
+Tipo de interação | 3 | Interface gráfica
+Regras de negócio | 2 | Contém: Estar logado e ter IC cadastrada sem professor revisor
+Entidades | 1 | Coordenador
+Tipo de manipulação | 3 | Atualiza a variável de professor corretor
+
+UC | UC-05 Enviar resposta sobre proposta de correção | Justificativa
 -- | -- | --
 Tipo de interação | 3 | Interface gráfica
 Regras de negócio | 2 | Contém: Estar logado e ter IC cadastrada sem professor revisor
