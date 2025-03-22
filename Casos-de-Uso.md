@@ -101,11 +101,13 @@
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
+        Não há fluxo alternativo
     </td>
 </tr>
 <tr>
     <td>Fluxo de Exceção</td>
     <td>
+        Não há fluxo de exceção
     </td>
 </tr>
 </table>
@@ -142,16 +144,16 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O Coordenador acessa portal<br>
-        2. O sistema mostra os professores mais compatíveis com o tema da IC<br>
-        3. O professor irá escolher uma das opções de professores para revisar a IC<br>
-        4. O sistema irá enviar a proposta para o proposta para professor<br>
+        1. O Coordenador ou Secretaria seleciona a opção de verificar status<br>
+        2. O sistema mostra todas as IC e seus status<br>
     </td>
 </tr>
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
-       Não há fluxo alternativo.
+        Repete passos 1 e 2<br>
+        3. O Coordenador ou Secretaria seleciona uma IC específica<br>
+        4. O sistema busca a IC e mostra mais informações sobre o status da IC<br>
     </td>
 </tr>
 <tr>
@@ -165,7 +167,7 @@
 
 ***
 
-# UC-02 Selecionar professor revisor
+# UC-04 Selecionar professor revisor
 <table border="1">
 <tr>
     <td><b>Caso de Uso</b></td>
