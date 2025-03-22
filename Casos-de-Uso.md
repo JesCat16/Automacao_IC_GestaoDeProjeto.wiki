@@ -1,4 +1,4 @@
-<img width="569" alt="image" src="https://github.com/user-attachments/assets/deef870b-be88-4c60-bca6-8248a20649f3" />
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/0c51541f-7247-4855-88be-43cee6610d9e" />
 
 # UC-01 Submeter Aluno
 <table border="1">
