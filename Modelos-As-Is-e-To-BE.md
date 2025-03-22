@@ -7,6 +7,9 @@
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/de7204e0-75fa-40df-97ba-812cd478a9d7" />
 
 ### Visualizar Status
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/c05d0d2a-ba90-4747-984b-f5424c861e74" />
+
+***
 
 ## TO BE
 <!-- ![ToBe](https://github.com/user-attachments/assets/abdf911e-4a4c-4bc0-9d82-1fba024fa0e7) -->
