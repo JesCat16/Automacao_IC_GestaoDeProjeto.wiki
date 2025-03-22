@@ -224,3 +224,64 @@
 
 
 ***
+
+
+# UC-05 Enviar resposta sobre proposta de correção
+<table border="1">
+<tr>
+    <td><b>Caso de Uso</b></td>
+    <td><b>Descrição</b></td>
+</tr>
+<tr>
+    <td>Identificador</td>
+    <td>UC-05 Enviar resposta sobre proposta de correção</td>
+</tr>
+<tr>
+    <td>Função</td>
+    <td>Professor informa se aceita ou não a proposta de correção da IC</td>
+</tr>
+<tr>
+    <td>Atores</td>
+    <td>Professor</td>
+</tr>
+<tr>
+    <td>Pré-Condição</td>
+    <td>Professor ser escolhido para revisar uma IC</td>
+</tr>
+<tr>
+    <td>Pós-Condição</td>
+    <td>Professor envia resposta</td>
+</tr>
+<tr>
+    <td>Fluxo Principal</td>
+    <td>
+        1. O professor recebe proposta de IC pelo e-mail<br>
+        2. O professor acessa e loga no sistema<br>
+        3. O professor acessa IC<br>
+        4. O sistema mostra proposta de correção para o professor<br>
+        5. O professor verifica a proposta e envia sua resposta<br>
+        6. O sistema informa ao professor que a resposta foi enviada
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo</td>
+    <td>
+        Repete passo 1
+        1. O professor recusa a proposta<br>
+        6. O sistema informa ao Coordenador que o professor recusou a proposta<br>
+        7. O sistema requere novo professor<br>
+        Retorna ao passo 3
+    </td>
+</tr>
+<tr>
+    <td>Fluxo de Exceção</td>
+    <td>
+        Não há fluxo de exceção.
+    </td>
+</tr>
+</table>
+
+
+***
+
+
