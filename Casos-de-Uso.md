@@ -1,4 +1,6 @@
-<img width="674" alt="image" src="https://github.com/user-attachments/assets/0c51541f-7247-4855-88be-43cee6610d9e" />
+
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/1b5daab4-8515-4827-b4a7-22822497890f" />
+
 
 # UC-01 Verificar Aluno
 <table border="1">
