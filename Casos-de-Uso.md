@@ -12,7 +12,7 @@
 </tr>
 <tr>
     <td>Função</td>
-    <td>Submeter uma iniciação científica para aprovação</td>
+    <td>Submeter alunos para realizarem uma IC</td>
 </tr>
 <tr>
     <td>Atores</td>
@@ -24,12 +24,12 @@
 </tr>
 <tr>
     <td>Pós-Condição</td>
-    <td>Poderá submeter a IC</td>
+    <td>Saberá se alunos submetidos estão aptos para realizarem uma IC</td>
 </tr>
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O professor seleciona a opção de submeter Aluno<br>
+        1. O professor seleciona a opção de submeter alunos<br>
         2. O sistema mostra formulário de preenchimento requerendo informações dos alunos que irão desenvolver a IC<br>
         3. O professor preencher o formulário e o envia para o sistema clicando em enviar<br>
         4. O sistema irá analisar se os alunos estão aptos para desenvolver a IC<br>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
     <td>Identificador</td>
-    <td>UC_01 Submeter IC</td>
+    <td>UC_02 Submeter IC</td>
 </tr>
 <tr>
     <td>Função</td>
@@ -92,7 +92,7 @@
     <td>Fluxo Principal</td>
     <td>
         1. O professor seleciona a opção de submeter IC<br>
-        2. O sistema mostra formulário de preenchimento requerindo informações da IC<br>
+        2. O sistema mostra formulário de preenchimento requerendo informações da IC<br>
         3. O professor preencher o formulário e o envia para o sistema clicando em enviar<br>
         4. O sistema gera o protocolo da IC<br>
         5. O sistema informa o professor que a IC foi aprovada para desenvolvimento e envia o protocolo para a secretaria<br>
