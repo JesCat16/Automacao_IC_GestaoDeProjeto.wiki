@@ -6,6 +6,12 @@ Regras de negócio | 1 | Contém uma regra: estar logado no sistema
 Entidades | 1 | Professor
 Tipo de manipulação | 2 | Criação de cadastro da IC
 
+UC | UC-03 | Justificativa
+-- | -- | --
+Tipo de interação | 3 | Uso de Interface Gráfica
+Regras de negócio | 2 | Contém regras: Estar logado no sistema e existir pelo menos uma IC ativa
+Entidades | 2 | Coordenador e Secretaria
+Tipo de manipulação | 1 | Leitura de dados
 
 UC | UC-04 | Justificativa
 -- | -- | --
@@ -14,21 +20,13 @@ Regras de negócio | 2 | Contém: Estar logado e ter IC cadastrada sem professor
 Entidades | 1 | Coordenador
 Tipo de manipulação | 3 | Atualiza a variável de professor corretor
 
-
-UC | UC-03 | Justificativa
--- | -- | --
-Tipo de interação | 3 | Uso de Interface Gráfica
-Regras de negócio | 2 | Contém regras: Estar logado no sistema e existir pelo menos uma IC ativa
-Entidades | 2 | Coordenador e Secretaria
-Tipo de manipulação | 1 | Leitura de dados
-
-
 # Estimativa baseada em PUC
 
 Caso de Uso | Tipo de Interção | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 UC-01 | 3 | 1 | 1 | 2 | 7 | 1 | 7 | 18 | 3,5
 UC-02 | 3 | 2 | 1 | 3 | 9 | 1 | 9 | 18 | 4,5
+UC-03 | 3 | 2 | 2 | 1|8|1|8|18|4
 
 
 # Calculos de esforço, prazos e custos
