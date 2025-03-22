@@ -203,17 +203,19 @@
     </td>
 </tr>
 <tr>
-    <td>Fluxo Alternativo</td>
+    <td>Fluxo Alternativo 1</td>
     <td>
-        Repete passos 1 a 4
+        Repete passos 1 a 4<br>
         5. O professor recusa a prosposta<br>
         6. O sistema informa ao Coordenador que o professor recusou a proposta<br>
         7. O sistema requere novo professor<br>
         Retorna ao passo 3
     </td>
+</tr>
+<tr>
     <td>Fluxo Alternativo 2</td>
     <td>
-        Repete passos 1 a 4
+        Repete passos 1 a 4<br>
         5. O sistema verifica que passou 1 mês desde o envio da proposta e não houve resposta<br>
         6. O sistema informa ao Coordenador que o professor não respondeu a proposta<br>
         7. O sistema requere novo professor<br>
