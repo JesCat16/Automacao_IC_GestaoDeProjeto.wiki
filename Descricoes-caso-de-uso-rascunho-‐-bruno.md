@@ -99,11 +99,13 @@
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
+        Não há fluxo alternativo
     </td>
 </tr>
 <tr>
     <td>Fluxo de Exceção</td>
     <td>
+        Não há fluxo de exceção
     </td>
 </tr>
 </table>
@@ -140,16 +142,16 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O Coordenador acessa portal<br>
-        2. O sistema mostra os professores mais compatíveis com o tema da IC<br>
-        3. O professor irá escolher uma das opções de professores para revisar a IC<br>
-        4. O sistema irá enviar a proposta para o proposta para professor<br>
+        1. O Coordenador ou Secretaria seleciona a opção de verificar status<br>
+        2. O sistema mostra todas as IC e seus status<br>
     </td>
 </tr>
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
-       Não há fluxo alternativo.
+        Repete passos 1 e 2
+        3. O Coordenador ou Secretaria seleciona uma IC específica<br>
+        4. O sistema busca a IC e mostra mais informações sobre o status da IC<br>
     </td>
 </tr>
 <tr>
@@ -163,7 +165,7 @@
 
 ***
 
-# UC-02 Selecionar professor revisor
+# UC-04 Selecionar professor revisor
 <table border="1">
 <tr>
     <td><b>Caso de Uso</b></td>
@@ -171,7 +173,7 @@
 </tr>
 <tr>
     <td>Identificador</td>
-    <td>UC_02 Selecionar professor revisor</td>
+    <td>UC_04 Selecionar professor revisor</td>
 </tr>
 <tr>
     <td>Função</td>
@@ -194,14 +196,28 @@
     <td>
         1. O Coordenador acessa proposta de IC<br>
         2. O sistema mostra os professores mais compatíveis com o tema da IC<br>
-        3. O professor irá escolher uma das opções de professores para revisar a IC<br>
-        4. O sistema irá enviar a proposta para o proposta para professor<br>
+        3. O Coordenador irá escolher uma das opções de professores para revisar a IC<br>
+        4. O sistema irá enviar a proposta para o professor e aguardará resposta<br>
+        5. O professor aceita a proposta<br>
+        6. O sistema informa ao Coordenador que o professor aceitou a proposta
     </td>
 </tr>
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
-       Não há fluxo alternativo.
+        Repete passos 1 a 4
+        5. O professor recusa a prosposta<br>
+        6. O sistema informa ao Coordenador que o professor recusou a proposta<br>
+        7. O sistema requere novo professor<br>
+        Retorna ao passo 3
+    </td>
+    <td>Fluxo Alternativo 2</td>
+    <td>
+        Repete passos 1 a 4
+        5. O sistema verifica que passou 1 mês desde o envio da proposta e não houve resposta<br>
+        6. O sistema informa ao Coordenador que o professor não respondeu a proposta<br>
+        7. O sistema requere novo professor<br>
+        Retorna ao passo 3
     </td>
 </tr>
 <tr>
@@ -214,3 +230,63 @@
 
 
 ***
+
+
+# UC-05 Enviar resposta sobre proposta de correção
+<table border="1">
+<tr>
+    <td><b>Caso de Uso</b></td>
+    <td><b>Descrição</b></td>
+</tr>
+<tr>
+    <td>Identificador</td>
+    <td>UC-05 Enviar resposta sobre proposta de correção</td>
+</tr>
+<tr>
+    <td>Função</td>
+    <td>Professor informa se aceita ou não a proposta de correção da IC</td>
+</tr>
+<tr>
+    <td>Atores</td>
+    <td>Professor</td>
+</tr>
+<tr>
+    <td>Pré-Condição</td>
+    <td>Professor ser escolhido para revisar uma IC</td>
+</tr>
+<tr>
+    <td>Pós-Condição</td>
+    <td>Professor envia resposta</td>
+</tr>
+<tr>
+    <td>Fluxo Principal</td>
+    <td>
+        1. O professor recebe proposta de IC pelo e-mail<br>
+        2. O professor acessa e loga no sistema<br>
+        3. O professor acessa IC<br>
+        4. O sistema mostra proposta de correção para o professor<br>
+        5. O professor verifica a proposta e envia sua resposta<br>
+        6. O sistema informa ao professor que a resposta foi enviada
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo</td>
+    <td>
+        Repete passo 1
+        1. O professor recusa a proposta<br>
+        6. O sistema informa ao Coordenador que o professor recusou a proposta<br>
+        7. O sistema requere novo professor<br>
+        Retorna ao passo 3
+    </td>
+</tr>
+<tr>
+    <td>Fluxo de Exceção</td>
+    <td>
+        Não há fluxo de exceção.
+    </td>
+</tr>
+</table>
+
+
+***
+
