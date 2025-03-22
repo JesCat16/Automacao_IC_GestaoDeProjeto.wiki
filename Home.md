@@ -18,6 +18,5 @@ Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que 
 1. [Canvas do Projeto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Canva)
 2. [Backlog de Produto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Backlog-de-Produto)
 3. [Casos de Uso](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Casos-de-Uso)
-    > [Descrição dos casos de uso](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Descricoes-caso-de-uso-rascunho-%E2%80%90-bruno)
 4. [Modelos As Is e To Be](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Modelos-As-Is-e-To-BE)
 5. [PUCS](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/PUCS)
