@@ -223,9 +223,6 @@
 </table>
 
 
-***
-
-
 # UC-05 Enviar resposta sobre proposta de correção
 <table border="1">
 <tr>
@@ -255,22 +252,30 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O professor recebe proposta de IC pelo e-mail<br>
-        2. O professor acessa e loga no sistema<br>
-        3. O professor acessa IC<br>
-        4. O sistema mostra proposta de correção para o professor<br>
-        5. O professor verifica a proposta e envia sua resposta<br>
-        6. O sistema informa ao professor que a resposta foi enviada
+        1. O sistema envia e-mail com a proposta de revisão para o professor<br>
+        2. O sistema aguarda resposta do professor<br>
+        2. O professor recebe proposta de IC pelo e-mail<br>
+        3. O professor acessa e loga no sistema<br>
+        4. O professor acessa IC<br>
+        5. O sistema mostra proposta de correção para o professor<br>
+        6. O professor verifica a proposta e envia sua resposta<br>
+        7. O sistema informa ao professor que a resposta foi enviada
     </td>
 </tr>
 <tr>
     <td>Fluxo Alternativo</td>
     <td>
-        Repete passo 1
-        1. O professor recusa a proposta<br>
-        6. O sistema informa ao Coordenador que o professor recusou a proposta<br>
-        7. O sistema requere novo professor<br>
-        Retorna ao passo 3
+        Repete passo 2
+        3. O sistema verifica que o professor não respondeu dentro de uma semana e reenvia o e-mail para o professor<br>
+        Retorna ao passo 2
+    </td>
+</tr>
+<tr>
+    <td>Fluxo Alternativo 1</td>
+    <td>
+        Repete passos 2<br>
+        3. O sistema verifica que o professor não respondeu dentro de um mês<br>
+        4. O sistema envia e-mail avisando professor que a proposta de revisão foi cancelada
     </td>
 </tr>
 <tr>
@@ -283,5 +288,3 @@
 
 
 ***
-
-
