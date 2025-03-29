@@ -21,3 +21,4 @@ Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que 
 4. [Modelos As Is e To Be](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Modelos-As-Is-e-To-BE)
 5. [Detalhamento de tarefas](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Detalhamento-de-Tarefa)
 6. [PUCS](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/PUCS)
+7. [Riscos](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Riscos)
