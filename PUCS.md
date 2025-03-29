@@ -38,7 +38,7 @@ Tipo de interação | 5 | Uso de Interface Gráfica, se comunicar via rede com A
 Regras de negócio | 2 | Contém 2 regras: Estar logado e professor precisa ter sido escolhido pelo coordenador
 Entidades | 1 | IC
 Tipo de manipulação | 3 |  Atualiza a variável de professor corretor no protocolo da IC
-Total | 9
+Total | 11
 
 # Estimativa baseada em PUC
 
