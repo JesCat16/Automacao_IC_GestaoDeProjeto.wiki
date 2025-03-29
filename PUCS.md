@@ -34,24 +34,30 @@ Total | 12
 
 UC | UC-05 Enviar resposta sobre proposta de correção | Justificativa
 -- | -- | --
-Tipo de interação | 3 | Uso de Interface Gráfica, se comunicar via rede com API do banco de dados
+Tipo de interação | 5 | Uso de Interface Gráfica, se comunicar via rede com API do banco de dados
 Regras de negócio | 2 | Contém 2 regras: Estar logado e professor precisa ter sido escolhido pelo coordenador
-Entidades | 2 | Professor e IC
+Entidades | 1 | IC
 Tipo de manipulação | 3 |  Atualiza a variável de professor corretor no protocolo da IC
-Total | 10
+Total | 9
 
 # Estimativa baseada em PUC
 
 Caso de Uso | Tipo de Interção | Regras de negócio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | PA | DA | PUC
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-UC-01 | 3 | 1 | 1 | 1 | 6 | 1 | 6 | 18 | 3
-UC-02 | 3 | 2 | 1 | 2 | 8 | 1 | 8 | 18 | 4
-UC-03 | 3 | 2 | 2 | 1|8|1|8|18|4
-UC-04 | 3 | 2 | 1 | 3 | 9 | 1 | 9 | 18 | 4,5
+UC-01 | 5 | 2 | 1 | 1 | 9 | 1 | 9 | 18 | 4,5
+UC-02 | 5 | 2 | 1 | 2 | 10 | 1 | 10 | 18 | 5
+UC-03 | 5 | 2 | 1 | 1|9|1|9|18|4,5
+UC-04 | 5 | 2 | 2 | 3 | 12 | 1 | 12 | 18 | 6
+UC-05 | 5|2|1|3|11|1|11|18|5,5
 
-
+Total PUC = 25,5
 
 # Calculos de esforço, prazos e custos
 ### PUC =  20h/puc 
-### Jornada =  8 horas\dia 
+TOTAL DE HORAS = 510 HORAS
+### Jornada =  8 horas\dia
+TOTAL DE DIAS = 64 DIAS 
 ### Valor hora = R$ 70,00 
+TOTAL DE HORAS = R$ 35700,00
+
+
