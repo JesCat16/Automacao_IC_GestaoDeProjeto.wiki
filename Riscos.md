@@ -23,4 +23,13 @@ Risk07 | Falta de transparência da parte da Instituição (Pessoa) | Média | M
 Risk08 | Baixa adesão da Instituição (Pessoa) | Baixa | Alto | Média
 Risk09 | Indisponibilidade de um membro do grupo (Pessoa) | Baixa | Média | Baixa
 
+ID | Descrição | Ação de Mitigação (redução de   probabilidade) | Ação de Mitigação (redução de impacto)
+-- | -- | -- | --
+Risk01 | Indiponibilidade do servidor temporariamente (Tecnologia) | Verificação constante do estado do servidor | Ter pelo menos uma cópia do servidor
+Risk02 | API ficar obsoleta (Tecnologia) | Verificação da atualização do Captcha e do Latess | Ter informações disponíveis em outro lugar
+Risk04 | Não terminar no tempo determinado (Projeto) | Monitoramento constante do cronograma | Seguir o cronograma
+Risk05 | Mudança de requisitos frequentes (Projeto) | Realizar a validação com o cliente constantemente | Estabelecer um desenvolvimento modular
+Risk06 | Não existe conhecimento integral do processo (Projeto) | Realizar entrevista com os Stakeholders | Criar prototipação
+Risk07 | Falta de transparência da parte da Instituição (Pessoa) | Realizar entrevista com os Stakeholders | Fazer um projeto genérico
+Risk08 | Baixa adesão da Instituição (Pessoa) | Fazer uma propaganda melhor do processo | Ter um cliente pré-estabelecido
 
