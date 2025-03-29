@@ -33,3 +33,9 @@ Risk06 | Não existe conhecimento integral do processo (Projeto) | Realizar entr
 Risk07 | Falta de transparência da parte da Instituição (Pessoa) | Realizar entrevista com os Stakeholders | Fazer um projeto genérico
 Risk08 | Baixa adesão da Instituição (Pessoa) | Fazer uma propaganda melhor do processo | Ter um cliente pré-estabelecido
 
+ID | Descrição | Ação de Contigência
+-- | -- | --
+Risk02 | API ficar obsoleta (Tecnologia) | Repensar a utilização da API
+Risk05 | Mudança de requisitos frequentes (Projeto) | Restruturar o projeto
+Risk06 | Não existe conhecimento integral do processo (Projeto) | Aumentar o prazo
+
