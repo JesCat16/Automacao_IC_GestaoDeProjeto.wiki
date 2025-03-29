@@ -1,7 +1,12 @@
+# Riscos
+
+## Identificação de Riscos
+
+### Lista de Riscos:
 
 ID | Descrição | Fonte
 -- | -- | --
-Risk01 | Indiponibilidade do servidor temporariamente | Tecnologia - hardware
+Risk01 | Indisponibilidade do servidor temporariamente | Tecnologia - hardware
 Risk02 | API ficar obsoleta | Tecnologia - software
 Risk03 | Indisponibilidade do Latess | Tecnologia - software
 Risk04 | Não terminar no tempo determinado | Projeto - cronograma
@@ -10,6 +15,8 @@ Risk06 | Não existe conhecimento integral do processo | Projeto - processo
 Risk07 | Falta de transparência da parte da Instituição | Pessoa - cliente
 Risk08 | Baixa adesão da Instituição | Pessoa - mercado
 Risk09 | Indisponibilidade de um membro do grupo | Pessoa - equipe
+
+## Análise de Riscos
 
 ID | Descrição | Probabilidade | Impacto | Importância
 -- | -- | -- | -- | --
@@ -23,6 +30,10 @@ Risk07 | Falta de transparência da parte da Instituição (Pessoa) | Média | M
 Risk08 | Baixa adesão da Instituição (Pessoa) | Baixa | Alto | Média
 Risk09 | Indisponibilidade de um membro do grupo (Pessoa) | Baixa | Média | Baixa
 
+## Planos de Mitigação e Contingência de Riscos
+
+### Planos de Mitigação:
+
 ID | Descrição | Ação de Mitigação (redução de   probabilidade) | Ação de Mitigação (redução de impacto)
 -- | -- | -- | --
 Risk01 | Indiponibilidade do servidor temporariamente (Tecnologia) | Verificação constante do estado do servidor | Ter pelo menos uma cópia do servidor
@@ -33,7 +44,9 @@ Risk06 | Não existe conhecimento integral do processo (Projeto) | Realizar entr
 Risk07 | Falta de transparência da parte da Instituição (Pessoa) | Realizar entrevista com os Stakeholders | Fazer um projeto genérico
 Risk08 | Baixa adesão da Instituição (Pessoa) | Fazer uma propaganda melhor do processo | Ter um cliente pré-estabelecido
 
-ID | Descrição | Ação de Contigência
+### Planos de Contingência:
+
+ID | Descrição | Ação de Contingência
 -- | -- | --
 Risk02 | API ficar obsoleta (Tecnologia) | Repensar a utilização da API
 Risk05 | Mudança de requisitos frequentes (Projeto) | Restruturar o projeto
