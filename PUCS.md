@@ -50,7 +50,7 @@ UC-03 | 5 | 2 | 1 | 1|9|1|9|18|4,5
 UC-04 | 5 | 2 | 2 | 3 | 12 | 1 | 12 | 18 | 6
 UC-05 | 5|2|1|3|11|1|11|18|5,5
 
-Total PUC = 25,5
+**Total PUC = 25,5**
 
 # Calculos de esforço, prazos e custos
 ### PUC =  20h/puc 
