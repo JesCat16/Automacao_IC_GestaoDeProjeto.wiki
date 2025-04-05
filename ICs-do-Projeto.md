@@ -4,6 +4,12 @@
 
 - GitHub é o principal sistema de gestão de configuração do projeto por apresentar ótimos sistemas de versionamento. Além disso o time possui um ótimo conhecimento sobre suas funcionalidades.<br>
 
+- Controle de Mudanças: 
+1. Identificação de uma possível mudança por um membro da equipe (PO, Scrum Master ou equipe Dev)
+2. Membro solicita mudança para o resto do time
+3. Time analisa se mudança é pertinente ou não, além de verificar os impactos da mudança
+4. Mudança é aprovada ou rejeitada pelo time
+
 ***
 
 ### Processos de Iniciação
