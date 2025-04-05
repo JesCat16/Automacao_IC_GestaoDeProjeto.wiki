@@ -8,7 +8,7 @@ H1 | Como professor, quero cadastrar   ICs novas no sistema de cadastramento par
 H2 | Como Coordenador, quero   visualizar as opções de professores disponíveis para poder avaliar a IC para   que seja enviado para um professor condizente para avaliação | Alta
 H3 | Como Secretaria e Coordenação, quero poder   visualizar, com maior facilidade, o status atual de todas as iniciações científicas de forma facilitada para que consiga fazer o Coordenador e a Secretaria ter um feedack mais rápido quanto ao status e pendências | Alta
 H4 | Como Coordenador e Secretaria,   quero poder filtrar as informações de acordo com o tempo de pendência para   poder visualizar o atraso no envio com mais facilidade e cobrar com mais   facilidade | Baixa
-H5 | Como Professor, quero visualizar   a disponibilidade do aluno para realizar a IC por causa de algum status   negativo que possa impedir de relizar a pesquisa para poder visualizar   quaisquer restrições antes de cadastrar. | Alta
+H5 | Como Professor, quero visualizar   a disponibilidade do aluno para realizar a IC por causa de algum status   negativo que possa impedir de realizar a pesquisa para poder visualizar   quaisquer restrições antes de cadastrar. | Alta
 
 
 
