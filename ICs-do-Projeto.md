@@ -16,6 +16,8 @@
 - **Regras de Negócio**: Documento que contem as regras que regem o negocio do nosso projeto.<br>
 - **PUCS**: Documento que define os esforços e estimativas de tempo para o desenvolvimento do projeto.<br>
 - **Backlog**: Documento de planejamento para registrar as funcionalidades que precisam serem desenvolvidas para o projeto.<br>
+- **Cronograma**: Documento que estabelece os prazos para cada sprint de desenvolvimento. <br>
+- **Quadro Kanban**: Documento com as atividades do backlog definidas para cada sprint. <br>
 
 ***
 
