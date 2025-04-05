@@ -13,16 +13,6 @@ Esse projeto consiste na criação de uma aplicação para a faculdade FEI, que 
 
 ***
 
-## ICs do projeto:
-- Canvas
-- Modelo To Be
-- Detalhamento de tarefas
-- Casos de uso
-- Riscos
-- Backlog
-
-***
-
 
 ## Páginas da Wiki
 1. [Canvas do Projeto](https://github.com/JesCat16/Automacao_IC_GestaoDeProjeto/wiki/Canva)
