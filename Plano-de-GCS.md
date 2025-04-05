@@ -1,4 +1,4 @@
-## Lista de ICs
+## Plano de GCS
 
 - Modelo de configuração utilizando como base o Ciclo de Vida do projeto. <br>
 
