@@ -1,6 +1,7 @@
 ## Lista de ICs
 
 - Modelo de configuração utilizando como base o Ciclo de Vida do projeto. <br>
+
 - GitHub é o principal sistema de gestão de configuração do projeto por apresentar ótimos sistemas de versionamento. Além disso o time possui um ótimo conhecimento sobre suas funcionalidades.<br>
 
 ***
