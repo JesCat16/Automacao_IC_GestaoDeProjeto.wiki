@@ -12,6 +12,8 @@
 
 ***
 
+## ICs
+
 ### Processos de Iniciação
 - **Canvas** : Principal documento de kickoff do projeto, contém as principais informações do projeto que foram apresentadas para os clientes na reunião de kickoff e é utilizado como base para o projeto.<br>
 
