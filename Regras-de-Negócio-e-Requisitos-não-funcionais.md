@@ -1,15 +1,11 @@
 # Regras de negócio<br>
 
-1.Seguir LGPD <br>
-2.Realizar testes dentro da instituição<br>
-3.Utilizar a Orientação a Serviço<br>
-4.Realizar desenvolvimento no período de 1 (um) ano<br>
-5.Utilizar o método SCRUM<br>
-6.Usuário necessita ter uma conta<br>
-7.Ter pelo menos uma IC cadastrada<br>
-8.O Professor deve ser escolhido baseado no currículo Lattes<br>
-9.Aluno e Professor precisam estar aptos para realizar cadastro de Iniciação<br>
-10.O Sistema deve se integrar com o sistema atual disponível da Instituição<br>
+1.	Realizar desenvolvimento no período de 1 (um) ano
+2.	Usuário necessita ter uma conta
+3.	Ter pelo menos uma IC cadastrada
+4.	O Professor deve ser escolhido baseado no currículo Lattes
+5.	Aluno e Professor precisam estar aptos para realizar cadastro de Iniciação
+
 
 ***
 
