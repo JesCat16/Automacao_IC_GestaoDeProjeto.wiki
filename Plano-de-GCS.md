@@ -24,7 +24,7 @@
 - **Backlog**: Documento de planejamento para registrar as funcionalidades que precisam serem desenvolvidas para o projeto.<br>
 - **Cronograma**: Documento que estabelece os prazos para cada sprint de desenvolvimento. <br>
 - **Quadro Kanban**: Documento com as atividades do backlog definidas para cada sprint. <br>
-
+- **Riscos**: Definem os principais pontos de atenção ao longo do desenvolvimento do projeto. <br>
 ***
 
 ### Processos de Execução
